@@ -1,6 +1,6 @@
 ﻿### Denis Naumov
 
-AI Solutions & Product Analyst based in Saint Petersburg. Studying Applied Mathematics & Computer Science at ITMO University (`AI360: ML Native`) and DS-Engineering at Avito Analytics Academy.
+AI Solutions & Product Analyst based in Saint Petersburg. Studying Applied Mathematics & Computer Science at ITMO University (`AI360: ML Native`); trained in DS-Engineering at Avito Analytics Academy (2025–2026).
 
 Previously worked on LLM automation, agent evaluation, and analytics at **T-Bank**, and on multi-agent RAG, RBAC, and backend prototyping at **LexFiles** (LegalTech AI platform).
 
